@@ -133,7 +133,7 @@ export const checkOrderStatus = async (internalRef) => {
 		throw new ErrorHandler("Provider configuration missing for this account", 400);
 	}
 
-	const providerData = await getProviderStatus(providerCode, merchantId, internalRef);
+	const providerData = await getProviderStatus(providerCode, merchantId, internalRef, order.amount);
 
 	if (providerData?.status === "success") {
 		order.status = "success";

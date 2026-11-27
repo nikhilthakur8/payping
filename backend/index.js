@@ -6,6 +6,7 @@ import connectDB from "./config/db.js";
 import routes from "./routes/index.js";
 import { errorMiddleware } from "./middleware/authMiddleware.js";
 import cleanupJob from "./cron/orderCleanup.js";
+import "./cron/paytmSession.js";
 import { webhookRetryJob } from "./services/webhookService.js";
 
 // Start Cron Jobs
